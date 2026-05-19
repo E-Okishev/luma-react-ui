@@ -1,0 +1,36 @@
+:root {
+  --ui-color-primary: #0069ff;
+  --ui-color-primary-hover: #0042d7;
+
+  --ui-color-accent: #de1385;
+  --ui-color-accent-hover: #aa095e;
+
+  --ui-color-dark: #3d424f;
+  --ui-color-dark-hover: #464c5e;
+
+  --ui-color-success: #16a34a;
+  --ui-color-success-hover: #15803d;
+
+  --ui-color-warning: #f59e0b;
+  --ui-color-warning-hover: #d97706;
+
+  --ui-color-danger: #dc2626;
+  --ui-color-danger-hover: #b91c1c;
+
+  --ui-color-info: #0ea5e9;
+  --ui-color-info-hover: #0284c7;
+
+  --ui-color-neutral: #64748b;
+  --ui-color-neutral-hover: #475569;
+
+  --ui-color-disabled: #eeeef1;
+  --ui-color-disabled-text: #b5b5b5;
+
+  --ui-color-text: #ffffff;
+  --ui-color-border: #30323f;
+
+  --ui-radius-default: 8px;
+  --ui-radius-rounded: 999px;
+
+  --ui-transition: all 0.3s linear;
+}

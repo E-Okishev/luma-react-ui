@@ -1,0 +1,41 @@
+.app {
+  min-height: 100vh;
+  padding: 40px;
+
+  font-family: Inter, system-ui, sans-serif;
+  background: #f6f7fb;
+  color: #30323f;
+}
+
+.app__title {
+  margin: 0 0 32px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.app__section {
+  margin-bottom: 32px;
+  padding: 24px;
+
+  background: #ffffff;
+  border: 1px solid #e6e8ef;
+  border-radius: 16px;
+}
+
+.app__section-title {
+  margin: 0 0 16px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.app__row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.app__full-width-wrapper {
+  width: 100%;
+  max-width: 420px;
+}
